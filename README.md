@@ -2,8 +2,6 @@
 
 **Infraestructura de Facturación para Creadores de SaaS.**
 
-![BillForge Dashboard](https://via.placeholder.com/1200x600?text=BillForge+Dashboard+Preview)
-
 > "BillForge no es solo un panel de control; es una infraestructura de facturación headless diseñada para desarrolladores que necesitan control total sobre su lógica de suscripción sin reinventar la rueda."
 
 ---
